@@ -1,1 +1,7 @@
+"id","nama","email","password","no_hp","role","avatar","is_active","created_at","updated_at"
+"1","Admin EcoMaps Madiun","admin@ecomaps.id","$2y$12$0EQs3qU2YA.1JA/rzWECBO6.mxJ4Wj.7y/2A51fBTH/6sNRNoCwx2","081234560001","admin",NULL,"1","2026-11-24 22:16:21","2026-11-24 17:11:46"
+"2","Budi Santoso (Mitra Bank Sampah)","budi.mitra@ecomaps.id","$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi","081234560002","mitra",NULL,"1","2026-11-24 22:16:21","2026-11-24 22:16:21"
+"3","Siti Rahmawati (Mitra Zero-Waste)","siti.mitra@ecomaps.id","$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi","081234560003","mitra",NULL,"1","2026-11-24 22:16:21","2026-11-24 22:16:21"
+"4","Andi Pratama","andi.warga@ecomaps.id","$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi","081234560004","warga",NULL,"1","2026-11-24 22:16:21","2026-11-24 22:16:21"
+"5","Nadia Putri","nadia.warga@ecomaps.id","$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi","081234560005","warga",NULL,"1","2026-11-24 22:16:21","2026-11-24 22:16:21"
 

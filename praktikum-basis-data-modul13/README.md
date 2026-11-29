@@ -35,7 +35,6 @@ praktikum-basis-data/
 │       └── schema_and_seed_sumber.sql
 ├── migration/
 │   ├── extraction/
-│   │   ├── extract_from_mysql.sql
 │   │   ├── users.csv
 │   │   ├── kategori_lokasi.csv
 │   │   └── lokasi.csv

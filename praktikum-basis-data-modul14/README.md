@@ -1,6 +1,6 @@
 # Praktikum Basis Data — Modul 14: Optimisasi Query, Transaksi, dan Evaluasi Jenis Basis Data
 
-Dokumentasi praktikum optimisasi query SQL, pengujian kontrol transaksi ACID pada **MySQL / MariaDB**, serta evaluasi arsitektur *Polyglot Persistence* (**MySQL + Neo4j**) pada database **`madiun_ecomaps_v2`** proyek **Madiun ECO-MAPS**.
+Dokumentasi praktikum optimisasi query SQL, pengujian kontrol transaksi ACID pada **MySQL**, serta evaluasi arsitektur *Polyglot Persistence* (**MySQL + Neo4j**) pada database **`madiun_ecomaps_v2`** proyek **Madiun ECO-MAPS**.
 
 ## A. Identitas Kelompok
 

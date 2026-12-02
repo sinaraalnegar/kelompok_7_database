@@ -13,7 +13,7 @@
 
 ---
 
-## 2. Evaluasi DBMS Tambahan (MySQL / MariaDB vs Neo4j)
+## 2. Evaluasi DBMS Tambahan (MySQL vs Neo4j)
 
 | Aspek | Hasil Analisis Kelompok 7 |
 | :--- | :--- |

@@ -1,0 +1,11 @@
+CREATE CONSTRAINT user_id_unique IF NOT EXISTS
+FOR (u:User) REQUIRE u.id IS UNIQUE;
+
+CREATE CONSTRAINT user_email_unique IF NOT EXISTS
+FOR (u:User) REQUIRE u.email IS UNIQUE;
+
+CREATE CONSTRAINT kategori_id_unique IF NOT EXISTS
+FOR (k:KategoriLokasi) REQUIRE k.id IS UNIQUE;
+
+CREATE CONSTRAINT lokasi_id_unique IF NOT EXISTS
+FOR (l:Lokasi) REQUIRE l.id IS UNIQUE;
